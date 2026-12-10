@@ -1,0 +1,1538 @@
+ADINEH — MASTER IMPLEMENTATION PROMPT
+
+Complete architectural, cinematic, interaction, visual, technical, and humanitarian upgrade
+
+You are working on ADINEH, a digital memorial and humanitarian platform. Your task is to inspect the current project, understand its existing implementation, and substantially improve the new version into an exceptionally polished, technically robust, emotionally meaningful experience.
+
+This is not a request for a generic redesign, a landing-page template, or a conceptual mock-up. It is an implementation brief. Study the actual repository, identify what exists, preserve good work, correct weaknesses, and implement the improvements in the codebase.
+
+Do not stop after producing a plan. Do not merely describe what should be done. Work through the project systematically and deliver the implemented result.
+
+---
+
+1. THE PURPOSE — THE MOST IMPORTANT REQUIREMENT
+
+ADINEH exists to remember the people killed on:
+
+- 18 and 19 Dey 2584
+- 8 and 9 January 2026
+
+Its purpose is remembrance, truth, dignity, humanitarian assistance, and hope.
+
+The central message is:
+
+They lived. They mattered. We remember. We will not forget. There is still hope.
+
+This purpose must influence every major design and implementation decision.
+
+The website must never feel like a generic charity template, an ordinary portfolio, a political campaign landing page, or a technology demonstration.
+
+It is a memorial first. Its architecture, animation, lighting, typography, photography, sound, and interactions must serve that purpose.
+
+The people being remembered must remain the emotional centre of the experience. The 3D environment is the setting through which visitors encounter their memories. Do not allow the architecture or visual effects to become more important than the people.
+
+The website must not trivialize suffering, turn tragedy into entertainment, or use suffering as a decorative aesthetic.
+
+Important distinction about Persepolis
+
+The Hall of the Hundred Columns at Persepolis is being used as the architectural setting for this memorial.
+
+Do not depict the destruction, demolition, burning, collapse, or deliberate damage of Persepolis or the Hall of the Hundred Columns.
+
+Do not create a scene suggesting that the memorial is destroying the building. Do not use destruction of ancient Iranian heritage as a metaphor for modern violence.
+
+The architecture should be reconstructed with dignity, monumental scale, and historical care. The memorial content belongs within the architecture.
+
+The emotional contrast should come from remembrance, absence, human stories, darkness, light, and hope—not from destroying the historical building.
+
+---
+
+2. FIRST ACTION: AUDIT THE ACTUAL PROJECT
+
+Before modifying anything, inspect the entire current repository.
+
+Do not assume the previous implementation is unchanged. This is the new version, so inspect what is actually present.
+
+Identify:
+
+- Framework and framework version.
+- Build system and package manager.
+- Application entry points.
+- Existing routes and navigation.
+- Three.js or React Three Fiber implementation, if present.
+- Camera and scroll controllers.
+- 3D models and geometry generators.
+- Materials, textures, lighting, shadows, and environment.
+- Existing flag/banner implementation.
+- Existing photographs and media assets.
+- Animation systems.
+- Responsive layout.
+- Accessibility implementation.
+- Internationalization and RTL handling.
+- Payment and contribution infrastructure.
+- API endpoints and server-side functionality.
+- Existing tests, linting, and build scripts.
+
+Inspect the source code, not just screenshots.
+
+Create a short internal audit identifying:
+
+1. What is already good and should be preserved.
+2. What is incomplete.
+3. What is visually weak.
+4. What is architecturally inaccurate.
+5. What is technically fragile.
+6. What must be replaced.
+7. What can be optimized without changing its appearance.
+
+Do not discard functioning features simply because you prefer another implementation.
+
+Do not overwrite existing photographs, models, content, payment configuration, or other assets without checking what they are used for.
+
+Do not invent missing information.
+
+If a feature already exists, improve it instead of creating a second competing implementation.
+
+---
+
+3. THE HOMEPAGE: ONE CINEMATIC 3D ENVIRONMENT
+
+Only the homepage should be a cinematic, immersive 3D experience.
+
+The homepage should feel like entering a monumental architectural space, not looking at a small 3D model inside a website.
+
+The visitor should experience:
+
+- An immense architectural interior.
+- Monumental columns rising far above human eye level.
+- A convincing sense of physical distance.
+- A coherent architectural structure.
+- Natural stone, timber, light, shadow, and atmospheric depth.
+- Memorial banners distributed throughout the architecture.
+- A carefully controlled emotional progression.
+- Interactive opportunities to explore individual memorials.
+
+The experience must be immersive without sacrificing navigation, accessibility, performance, or usability.
+
+3.1 Monumental scale
+
+The Hall must feel genuinely enormous.
+
+Avoid the appearance of:
+
+- A small house.
+- A corridor.
+- A showroom.
+- A museum diorama.
+- A miniature architectural model.
+- A game environment with exaggerated but physically incoherent proportions.
+
+The visitor's camera should represent a human being standing inside the building.
+
+Keep the primary walking camera at a plausible human eye height, approximately 1.6–1.8 metres above the floor.
+
+The columns should tower overhead. The roof should feel distant. The distance between the visitor and architectural elements should communicate the actual dimensions of the space.
+
+Do not solve scale by merely increasing every object randomly. Maintain coherent proportions between columns, floor, doors, walls, capitals, roof, banners, and the camera.
+
+Use a consistent real-world unit convention. Prefer one Three.js world unit to represent one metre.
+
+3.2 Architectural reference dimensions
+
+Use the following documented characteristics as the starting point:
+
+- Main hall: approximately 68.5 × 68.5 metres.
+- Main column arrangement: 10 rows × 10 columns.
+- Total main-hall columns: 100.
+- Main columns: approximately 14 metres high.
+- Northern portico: 16 columns.
+- Monumental entrances and doorways.
+- Supporting vestibules and surrounding architectural spaces.
+- Timber roof structure supported by the columns.
+
+The main hall must be square. Do not stretch the 10 × 10 arrangement into a long rectangular corridor.
+
+Establish the column grid using the actual square footprint and consistent spacing. The arrangement must look architecturally intentional when viewed from above, from the entrance, and from inside.
+
+Do not make the entire building out of repeated generic cylinders.
+
+---
+
+4. HISTORICAL ARCHITECTURE — RECONSTRUCT THE BUILDING PROPERLY
+
+The reconstruction should be historically informed, visually convincing, and technically coherent.
+
+Use archaeological documentation, architectural drawings, museum collections, and credible scholarly publications.
+
+Do not invent supposedly authentic details simply because they look attractive.
+
+Where the evidence does not establish an exact reconstruction, make a considered, visually plausible interpretation and document that uncertainty in the project's internal notes.
+
+4.1 Column anatomy
+
+Each main column should have a carefully modelled sequence of architectural elements:
+
+1. Proper base and plinth.
+2. Bell-shaped base.
+3. Discoid torus.
+4. Cylindrical fluted shaft.
+5. Elaborate floral and ornamental transition.
+6. Complex capital.
+7. Opposing double-bull protomes.
+
+The proportions must be consistent across the hall.
+
+The capitals must not look like generic Greek or Roman capitals.
+
+Study Achaemenid forms specifically.
+
+The double-bull capitals should have:
+
+- Two opposing animal foreparts.
+- Anatomically convincing sculptural forms.
+- Carefully modelled heads.
+- Horns and ears.
+- Decorative neck and shoulder elements.
+- Appropriate transitions into the architectural support.
+- Sufficient depth to read convincingly from below and at close range.
+
+Do not simplify the capitals into two spheres or generic animal heads.
+
+The fluting should have convincing depth, consistent spacing, and believable highlights and shadows.
+
+The base should have real geometric structure rather than a flat cylinder.
+
+4.2 Northern portico
+
+Build the northern portico as a meaningful architectural space, not an arbitrary extension.
+
+Respect its documented 16-column arrangement.
+
+Include the monumental doorways and the flanking architectural elements.
+
+Its visual relationship to the main square hall should be clear.
+
+The visitor should understand that this is a coherent historical building.
+
+4.3 Walls, entrances, and vestibules
+
+The architecture must not consist of columns floating in an empty space.
+
+Implement a credible architectural envelope:
+
+- Perimeter walls.
+- Monumental door frames.
+- Entrance thresholds.
+- Vestibules.
+- Architectural openings.
+- Appropriate wall thickness.
+- Door jambs and lintels.
+- Supporting architectural details.
+
+Use stone for the elements that should be stone and historically plausible mud-brick construction for the relevant wall structures.
+
+Do not make all walls look like polished marble.
+
+The building should have convincing mass, depth, and material variation.
+
+4.4 Roof and timber structure
+
+The hall must read as a roofed architectural space.
+
+Use a historically informed timber roof structure supported by the columns.
+
+Model:
+
+- Main timber beams.
+- Secondary beams.
+- Repeated structural members.
+- Appropriate joints and intersections.
+- Roof depth.
+- Shadow-producing geometry.
+- The relationship between the columns and the roof load.
+
+The exact roof reconstruction is not completely certain. Do not present an invented roof design as indisputable archaeological fact.
+
+The roof must nevertheless be visually coherent and structurally plausible.
+
+Do not use a generic modern ceiling, a flat black plane, or a random collection of floating wooden beams.
+
+The visitor should feel the height and mass of the roof overhead.
+
+4.5 Stone and timber materials
+
+Materials must be physically convincing.
+
+Use PBR materials with carefully controlled:
+
+- Albedo.
+- Roughness.
+- Normal detail.
+- Ambient occlusion.
+- Specular response.
+- Weathering.
+- Edge wear.
+- Surface variation.
+
+Stone should have subtle irregularities, natural tonal differences, and believable microstructure.
+
+Timber should have grain direction, colour variation, and appropriate roughness.
+
+Avoid:
+
+- Plastic-looking stone.
+- Uniform beige materials.
+- Excessively glossy floors.
+- Repeated procedural patterns that are obviously tiled.
+- Random noise used as a substitute for real material detail.
+
+The floor should feel like ancient stone paving, not a glossy pink-grey runway.
+
+Use plausible joints, subtle wear, surface imperfections, and grounded contact shadows.
+
+---
+
+5. THE MEMORIAL BANNERS — A CENTRAL FEATURE
+
+The memorial banners are not ordinary decorations.
+
+They represent real people and should be treated as individual memorial objects.
+
+They must be distributed throughout the architectural environment in a coherent, visually balanced way.
+
+Do not place them randomly.
+
+Plan their placement so that visitors can see them from different positions and discover them naturally while moving through the hall.
+
+The banners should feel physically attached to the architecture.
+
+5.1 Physical construction
+
+Each banner should have:
+
+- A realistic hanging fabric surface.
+- A proper upper mounting rod or attachment.
+- A securely attached top edge.
+- Natural gravity.
+- Subtle sagging.
+- A weighted lower hem.
+- Realistic folds.
+- Controlled edge movement.
+- Appropriate fabric thickness.
+- Correct lighting and shadow response.
+
+Do not make banners look like rigid rectangular boards.
+
+Do not make them look like floating photographs.
+
+Use a cloth simulation or an efficient procedural approximation.
+
+The top attachment should remain stable.
+
+The centre of the portrait area must remain readable.
+
+The lower and side edges may respond more visibly to wind.
+
+Avoid extreme deformation that makes faces or photographs unreadable.
+
+Each banner should have slightly different motion so that the entire room does not move in synchrony.
+
+5.2 Portrait and photograph presentation
+
+The banner must support a real memorial photograph.
+
+The photograph should remain visually stable and recognizable.
+
+Do not distort faces through UV errors, excessive cloth deformation, or bad aspect-ratio handling.
+
+Support:
+
+- Portrait photographs.
+- Different image aspect ratios.
+- High-resolution photographs.
+- Appropriate cropping.
+- Fallback images where no photograph is available.
+- Alt text.
+- Verified names and metadata.
+
+Never invent a person's name, photograph, identity, biography, or story.
+
+Use actual supplied memorial assets only.
+
+If a photograph has not been supplied or verified, use a neutral placeholder rather than an invented face.
+
+Do not use AI-generated faces to represent actual victims.
+
+The banner content should be data-driven so that adding another memorial does not require manually rebuilding the scene.
+
+5.3 Banner visual treatment
+
+The banners should look like real fabric in a monumental stone building.
+
+Use subtle textile texture, natural folds, realistic shading, and a dignified colour treatment.
+
+Do not apply heavy filters that obscure photographs.
+
+The memorial should feel personal and human.
+
+---
+
+6. CRITICAL NEW FEATURE: CLICK A BANNER, ENTER ITS MEMORIAL
+
+This is a required feature, not an optional enhancement.
+
+When a visitor clicks or taps a memorial banner, the camera must move toward that exact banner and make it the primary subject of the screen.
+
+The transition should feel like physically approaching the memorial.
+
+Do not simply enlarge the photograph in a modal while leaving the camera in place.
+
+Do not merely show a small tooltip.
+
+The camera must travel through the 3D environment.
+
+6.1 Interaction sequence
+
+Implement this complete sequence:
+
+Stage 1 — Discover
+
+The visitor sees a memorial banner within the hall.
+
+When the pointer moves over an interactive banner:
+
+- Show a subtle hover response.
+- Slightly increase visual emphasis.
+- Display a clear pointer cursor.
+- Optionally show a small, elegant prompt such as "View memorial".
+- Do not use a bright, game-like outline.
+
+On mobile, tapping should provide the equivalent interaction.
+
+Stage 2 — Select
+
+When the visitor clicks or taps a banner:
+
+- Identify the exact selected banner.
+- Record its world position, orientation, dimensions, and camera-facing direction.
+- Prevent accidental selection of banners behind it.
+- Temporarily suspend ordinary camera movement.
+- Prevent the scroll-driven camera path from fighting the selection animation.
+
+Stage 3 — Camera approach
+
+Animate the camera toward the selected banner.
+
+The camera should:
+
+- Travel along a collision-free path.
+- Move toward the front of the fabric.
+- Rotate smoothly to face the banner.
+- Preserve believable perspective.
+- Avoid passing through columns, walls, other banners, or the selected object.
+- Avoid sudden snapping or teleportation.
+- Decelerate naturally as it approaches.
+
+Use a carefully designed easing curve.
+
+The movement should feel deliberate, cinematic, and respectful.
+
+The selected banner should gradually become the dominant object in the composition.
+
+Do not use a simple scale animation on the banner as a substitute for camera movement.
+
+Stage 4 — Close-up
+
+The camera arrives at a close viewing position.
+
+The banner should occupy a substantial portion of the screen, with enough surrounding fabric visible to preserve its physical identity.
+
+The photograph must be large enough to examine comfortably.
+
+The camera should not clip through the cloth or photograph.
+
+Use a slight perspective angle rather than forcing every close-up into a perfectly flat 2D image.
+
+At this point, show the selected memorial information.
+
+6.2 Memorial information panel
+
+The close-up should reveal a carefully designed information presentation.
+
+Depending on the available verified data, display:
+
+- Photograph.
+- Full name.
+- Date or relevant verified date.
+- Location, if verified and appropriate to publish.
+- A short remembrance text or biography.
+- A link to the full memorial record, if one exists.
+
+Do not fabricate missing details.
+
+Do not display private information.
+
+If no biography exists, do not generate one.
+
+The content should be editable through the site's memorial data system rather than hardcoded into the 3D scene.
+
+The panel should be visually integrated with the experience, not a generic dashboard card.
+
+Keep the photograph prominent.
+
+Keep typography readable.
+
+Do not overwhelm the person with decorative elements.
+
+6.3 Exit and return
+
+Provide a clearly visible close/back control.
+
+When activated:
+
+- Close the memorial information panel.
+- Return the camera smoothly to the previous position and orientation.
+- Restore the previous scroll and camera state.
+- Re-enable normal navigation.
+- Preserve the visitor's location in the architectural journey.
+
+Do not send the visitor back to the beginning of the homepage.
+
+Support Escape on desktop.
+
+Support an accessible close control on mobile.
+
+6.4 Interaction robustness
+
+Handle all edge cases:
+
+- Clicking another banner while a close-up is active.
+- Clicking during the camera transition.
+- Repeated clicks.
+- A banner being removed from the data.
+- A photograph failing to load.
+- Mobile screen rotation.
+- Browser resize.
+- Scroll input during close-up.
+- Reduced-motion preferences.
+- WebGL context loss.
+
+Do not allow camera animations to overlap uncontrollably.
+
+Use an explicit interaction state machine, for example:
+
+- "exploring"
+- "approaching"
+- "memorial-focused"
+- "returning"
+
+The selected memorial must be represented by a stable identifier, not just an array index.
+
+The camera transition should be deterministic and reversible.
+
+6.5 Camera collision and depth
+
+The camera must not travel through architectural geometry.
+
+Implement a suitable collision-aware path or waypoint system.
+
+For each banner, calculate a safe approach position using the banner's normal direction and the surrounding geometry.
+
+The camera should arrive at a distance that allows the photograph to be seen clearly without clipping.
+
+The selected banner should face the camera correctly even if it is angled or attached to a different architectural surface.
+
+Do not assume all banners share the same orientation.
+
+6.6 Interaction design principle
+
+The interaction should communicate:
+
+You are not opening an image. You are approaching a person being remembered.
+
+Make it intimate without being theatrical.
+
+This feature should be one of the most polished parts of the entire website.
+
+---
+
+7. CAMERA JOURNEY AND SCROLL STORYTELLING
+
+The homepage should have a carefully designed cinematic journey.
+
+Scrolling should advance the visitor through a sequence of architectural and memorial moments.
+
+However, scrolling and wind must be controlled separately.
+
+7.1 Scroll position
+
+Scroll position controls:
+
+- Camera path.
+- Camera position.
+- Camera orientation.
+- Narrative progression.
+- Section transitions.
+- Which architectural details become visible.
+- The final architectural reveal.
+
+The journey should feel like a coherent visit through the Hall.
+
+Do not create a sequence of disconnected camera teleportations.
+
+Use smooth interpolation and well-designed camera curves.
+
+7.2 Scroll velocity
+
+Instantaneous scroll velocity controls wind intensity.
+
+Calculate velocity from the change in scroll position over elapsed time.
+
+The direction of scrolling should influence wind direction.
+
+Requirements:
+
+- Faster scrolling creates stronger wind.
+- Slower scrolling creates gentle wind.
+- Stopping scrolling allows the wind to decay naturally.
+- Scrolling upward reverses the wind direction.
+- Wind intensity must have a maximum limit.
+- Smooth the velocity to prevent jitter.
+- Avoid sudden changes from one frame to another.
+
+Use one shared wind field that drives the environmental effects.
+
+Do not independently animate every object with unrelated random values.
+
+7.3 Scroll and banner selection must not conflict
+
+When a banner is selected:
+
+- Pause or suspend the scroll-driven camera controller.
+- Preserve the current journey progress.
+- Do not let scroll events pull the camera away from the selected memorial.
+- Restore the previous state when the visitor exits the close-up.
+
+If the visitor scrolls while viewing a memorial, decide on a consistent and understandable behaviour. Do not allow accidental camera movement.
+
+---
+
+8. WIND, CLOTH, FLAMES, ATMOSPHERE, AND ENVIRONMENT
+
+Environmental motion should be driven by a coherent system.
+
+The environment should feel alive without becoming a distracting visual-effects demonstration.
+
+8.1 Shared wind field
+
+Implement a shared wind controller with:
+
+- Direction.
+- Intensity.
+- Smoothed velocity.
+- Gust variation.
+- Decay when scrolling stops.
+- Reversal when scrolling direction changes.
+
+Use this controller to influence:
+
+- Fabric banners.
+- Flames.
+- Dust.
+- Light atmospheric particles.
+- Subtle environmental motion.
+
+The system must be deterministic enough to remain visually stable and performant.
+
+8.2 Flames
+
+The current simplistic cone-shaped flames, if still present, must be replaced.
+
+Create believable stylized-realistic fire using an efficient procedural approach.
+
+Fire should have:
+
+- Irregular silhouettes.
+- A bright inner core.
+- A warmer outer flame.
+- Natural turbulence.
+- Non-uniform flicker.
+- Subtle emissive lighting.
+- Wind-responsive leaning.
+- Natural settling when wind stops.
+
+Avoid flames that look like orange plastic cones.
+
+Do not make fire the dominant subject of the scene.
+
+Use fire sparingly and with restraint.
+
+The purpose is atmosphere and remembrance, not spectacle.
+
+8.3 Dust and particles
+
+Add subtle environmental particles where they improve depth and atmosphere.
+
+They should:
+
+- Respond gently to the shared wind field.
+- Be visible mainly where light catches them.
+- Have varied size and opacity.
+- Move at different speeds and depths.
+- Avoid looking like snow, glitter, or a video-game particle effect.
+
+Do not fill the entire scene with particles.
+
+8.4 Haze and atmospheric depth
+
+Use restrained volumetric or approximated atmospheric effects.
+
+Create depth through:
+
+- Distance-based haze.
+- Subtle light scattering.
+- Carefully controlled ambient illumination.
+- Natural shadow falloff.
+- Atmospheric perspective.
+
+Avoid excessive fog that hides the architecture.
+
+8.5 Clouds and daylight
+
+Where exterior openings are visible, allow subtle environmental movement.
+
+Use daylight that feels physically plausible.
+
+The scene should not be permanently dark.
+
+The emotional progression may begin in a more subdued atmosphere and gradually reveal more daylight.
+
+Do not use a sudden artificial white flash or a simplistic "happy ending" lighting change.
+
+The ending should communicate continuity and hope without pretending the tragedy has been resolved.
+
+---
+
+9. VISUAL LANGUAGE OF BLOODSHED — SYMBOLIC, NOT GRAPHIC
+
+The memorial must not hide the reality of what happened.
+
+At the same time, do not turn bloodshed into a horror-game aesthetic.
+
+The visual language should acknowledge loss and violence with restraint.
+
+Explore a carefully controlled visual system using:
+
+- Muted crimson traces.
+- Subtle pigment-like marks.
+- Selective deep-red reflections.
+- Restrained crimson light interacting with stone.
+- Fine particles catching muted red light.
+- Carefully placed symbolic visual details.
+- Documentary photographs and verified testimony in appropriate content sections.
+
+The crimson should have meaning and placement.
+
+Do not randomly paint every surface red.
+
+Do not turn the entire building into a blood-covered environment.
+
+Do not use decorative blood splashes.
+
+Do not use dripping blood as a looping animation.
+
+Do not create pools of blood, flowing blood, or graphic gore.
+
+The visual treatment must remain dignified.
+
+If the project contains documentary evidence that requires more explicit imagery, place it in an appropriately labelled documentary section with suitable warnings and visitor control. Do not use graphic material as ambient homepage decoration.
+
+Do not remove the memorial's symbolic reference to bloodshed; refine its visual expression.
+
+---
+
+10. THE EMOTIONAL JOURNEY
+
+Design the homepage as a sequence with a deliberate emotional progression.
+
+The following is a narrative framework, not a requirement to use these exact words.
+
+Opening — The dates
+
+The first moment must establish the reason for the memorial.
+
+Display:
+
+18–19 Dey 2584
+8–9 January 2026
+
+The dates should be immediately understandable.
+
+Do not hide them behind a long animation.
+
+The visitor should recognize the purpose of the website within the first moments.
+
+Journey — The people
+
+The visitor moves through the monumental hall.
+
+Memorial banners become visible.
+
+Individual people are not treated as anonymous numbers.
+
+The visitor can approach and examine individual memorials.
+
+The camera and composition should create opportunities for quiet attention.
+
+Remembrance — Truth
+
+The experience should acknowledge what happened.
+
+Use verified records, testimony, and documented material.
+
+Do not invent historical facts, identities, or casualty statistics.
+
+The homepage can introduce the visitor to further documentation, while the full documentary content lives on the relevant pages.
+
+Ending — Hope
+
+Reveal the architecture as a complete, monumental space.
+
+Allow daylight to enter.
+
+The visitor should feel that memory continues.
+
+Do not use simplistic inspirational slogans or a forced happy ending.
+
+Hope should emerge from remembrance, continuity, and the refusal to forget.
+
+---
+
+11. HOMEPAGE NAVIGATION — ALWAYS AVAILABLE
+
+The homepage must retain a persistent navigation system.
+
+The 3D environment must never trap the visitor.
+
+The navigation should be:
+
+- Visible.
+- Elegant.
+- Responsive.
+- Accessible.
+- Legible over different lighting conditions.
+- Usable while the 3D scene is loading.
+- Available during the cinematic journey.
+- Available when a memorial close-up is open, without interfering with the selected memorial.
+
+Use a restrained overlay or an appropriately integrated navigation layer.
+
+Do not make the navigation look like a generic software dashboard.
+
+Do not hide all navigation behind an obscure menu on desktop.
+
+On mobile, use a clear and accessible navigation pattern.
+
+The navigation must link to real pages, not placeholder anchors.
+
+---
+
+12. THE OTHER WEBSITE PAGES — NOT 3D ENVIRONMENTS
+
+Only the homepage receives the full cinematic 3D treatment.
+
+Every other page should be practical, fast, polished, accessible, and easy to navigate.
+
+They must retain the ADINEH visual identity without repeating the immersive architectural experience.
+
+Do not add 3D scenes to every route.
+
+Do not make ordinary content difficult to read just to preserve a cinematic aesthetic.
+
+Keep the visual language consistent through typography, colours, imagery, spacing, and carefully designed transitions.
+
+Implement and preserve the following sections:
+
+"/" — Home
+
+The cinematic 3D memorial experience.
+
+"/remembrance" — Remembrance
+
+A structured memorial archive.
+
+Support verified records, individual stories, photographs, and searchable memorial entries.
+
+Use privacy-conscious publication controls.
+
+Never invent names or stories.
+
+"/gallery" — Gallery
+
+A carefully curated documentary and memorial gallery.
+
+Support high-resolution images, captions, source information, accessibility text, and appropriate content warnings.
+
+Respect copyright and consent.
+
+"/assistance" — Humanitarian assistance
+
+A private and secure application process for people seeking assistance.
+
+Protect applicants' identities and personal information.
+
+Do not expose private requests publicly.
+
+Do not make assistance conditional on supplying a photograph, portrait, public statement, or publicity consent.
+
+Use clear eligibility information and a humane application experience.
+
+"/transparency" — Transparency
+
+Present financial information clearly.
+
+Separate contributions, expenses, balances, and other relevant financial records.
+
+Use accurate dates, currency labels, and verifiable figures.
+
+Never invent financial data.
+
+"/contributors" — Contributors
+
+Recognize contributors without turning the page into a competition.
+
+Do not create donor rankings or leaderboards.
+
+Allow anonymous contributions.
+
+Do not pressure people into public recognition.
+
+"/contribute" — Contribute
+
+Explain how people can contribute.
+
+Support the actual configured payment methods.
+
+Do not display payment methods as operational until they are genuinely configured and tested.
+
+"/about" — About
+
+Explain ADINEH's purpose, principles, governance, and approach.
+
+Footer pages
+
+Implement:
+
+- "/privacy"
+- "/terms"
+- "/safeguarding"
+- "/contact"
+
+These pages must be real and accessible.
+
+---
+
+13. DESIGN SYSTEM
+
+The visual identity should feel editorial, architectural, restrained, and substantial.
+
+It must not look like a generic AI-generated website.
+
+Use layered visual depth, asymmetry, strong typography, deliberate spacing, and high-quality image composition.
+
+Avoid flat, generic layouts.
+
+Avoid excessive cards, rounded boxes, gradients, decorative blobs, and unnecessary glassmorphism.
+
+The site should have depth without becoming visually noisy.
+
+Suggested palette
+
+Use these colours as the initial design direction, then refine them against the actual assets:
+
+- Warm ivory: "#F3F0E8"
+- Obsidian: "#171918"
+- Muted crimson: "#762F32"
+- Stone: "#AAA398"
+- Botanical green: "#526B63"
+
+Do not turn every element into one of these colours.
+
+Use contrast and hierarchy.
+
+Crimson should have a deliberate memorial role, not become a generic accent everywhere.
+
+Typography
+
+Use typography appropriate for English, Persian, and German.
+
+Requirements:
+
+- Excellent Latin typography.
+- Excellent Persian typography.
+- Proper Persian shaping.
+- Correct RTL layout.
+- Correct punctuation and number handling.
+- Appropriate line lengths.
+- Strong heading hierarchy.
+- Readable body text.
+- Responsive font sizing.
+
+Do not simply reverse the entire page for RTL. Design and test the layout properly.
+
+---
+
+14. INTERNATIONALIZATION
+
+The website must support:
+
+- English.
+- Persian.
+- German.
+
+Persian must use a complete RTL layout.
+
+Do not treat translation as a superficial text substitution.
+
+Check:
+
+- Navigation order.
+- Alignment.
+- Text direction.
+- Number formatting.
+- Date presentation.
+- Mixed-language text.
+- Image captions.
+- Forms.
+- Validation messages.
+- Buttons.
+- Footer layout.
+- Mobile navigation.
+- Memorial close-up layout.
+
+Preserve the correct meaning of the dates in both calendars.
+
+Do not change the historical date notation without a clear reason.
+
+---
+
+15. TECHNICAL ARCHITECTURE
+
+Use the actual current repository as the starting point.
+
+The intended direction is a modern Next.js App Router + React + TypeScript application.
+
+If the current project is still a Vite React application, plan and implement a proper migration rather than simply adding Next.js as an unused dependency.
+
+Do not destroy working features during migration.
+
+15.1 Rendering strategy
+
+Use Server Components by default for ordinary content pages.
+
+Use Client Components only where interactivity is required.
+
+Load the Three.js homepage experience through an appropriate client-only boundary.
+
+Do not attempt to render WebGL on the server.
+
+Keep ordinary content pages fast and search-engine accessible.
+
+Use static rendering or server rendering where appropriate.
+
+15.2 3D architecture
+
+Separate the 3D implementation into understandable modules.
+
+Suggested responsibilities:
+
+- Hall geometry and architectural model.
+- Column and capital geometry.
+- Walls, doors, portico, and roof.
+- Materials and texture management.
+- Lighting and environment.
+- Camera path and scroll controller.
+- Wind controller.
+- Cloth/banner system.
+- Flame system.
+- Particle system.
+- Memorial interaction controller.
+- Asset loading and disposal.
+- Performance and device capability management.
+
+Do not place the entire scene, all state, all geometry, and all interaction logic into one enormous component.
+
+Use clear TypeScript interfaces.
+
+Avoid duplicated state.
+
+Avoid arbitrary magic numbers scattered throughout the code.
+
+Centralize architectural dimensions and camera parameters.
+
+15.3 Data-driven memorials
+
+Memorial banners must be driven by structured data.
+
+Each memorial should have a stable ID.
+
+A record should be able to provide:
+
+- ID.
+- Display name.
+- Photograph reference.
+- Photograph alternative text.
+- Memorial text.
+- Verified date information.
+- Optional verified location.
+- Publication status.
+- Banner placement.
+- Banner orientation.
+- Optional content warning.
+
+Do not put sensitive private information in public client-side data.
+
+Only publish information explicitly approved for publication.
+
+Use a data model that allows future memorials to be added without editing the 3D scene manually.
+
+15.4 Payment and security
+
+Preserve the existing payment configuration and inspect it before changing anything.
+
+Use server-side payment verification.
+
+Never trust a client-side success message as proof of payment.
+
+Keep secret keys out of browser bundles.
+
+Validate payment callbacks.
+
+Use idempotent payment processing.
+
+Keep contribution records and assistance application records separate.
+
+Do not expose applicant information.
+
+Do not invent payment-provider capabilities or mark untested payment methods as active.
+
+15.5 Asset management
+
+Use appropriate image formats and responsive sizes.
+
+Lazy-load non-critical imagery.
+
+Preload only essential assets.
+
+Use compressed textures and appropriate GPU formats where supported.
+
+Avoid loading every high-resolution photograph at the beginning of the homepage.
+
+For memorial close-ups, load the selected photograph at an appropriate resolution and show a good preview while the full image loads.
+
+Handle missing assets gracefully.
+
+---
+
+16. PERFORMANCE — THE SCENE MUST BE BEAUTIFUL AND USABLE
+
+A visually impressive scene that runs badly is not a successful implementation.
+
+Optimize for:
+
+- Desktop.
+- Mid-range laptops.
+- Mobile devices.
+- Integrated graphics.
+- Different GPU capabilities.
+- Different viewport sizes.
+- Different memory budgets.
+
+Use:
+
+- Instanced geometry for repeated columns and suitable repeated objects.
+- Level of detail.
+- Frustum culling.
+- Efficient shadow strategies.
+- Texture atlases where appropriate.
+- Compressed textures.
+- Efficient animation updates.
+- Controlled particle counts.
+- Proper disposal of geometries, materials, and textures.
+- Lazy loading.
+- Adaptive rendering quality.
+
+Do not create one independent high-cost draw call for every repeated architectural detail.
+
+Do not update every vertex unnecessarily.
+
+Do not allocate large temporary objects on every animation frame.
+
+Do not render at excessive device pixel ratios on mobile.
+
+Use a sensible adaptive pixel ratio.
+
+Do not use expensive real-time effects simply because they are available.
+
+Prioritize the visitor's view and the selected memorial.
+
+Fallback behaviour
+
+If WebGL is unavailable or fails:
+
+- Show a high-quality static architectural image or suitable fallback.
+- Preserve the dates and memorial message.
+- Preserve navigation.
+- Provide access to memorial records.
+- Do not leave an empty black screen.
+
+Respect "prefers-reduced-motion".
+
+Provide a reduced-motion experience that preserves access to the content and functionality.
+
+---
+
+17. AUDIO AND ACCESSIBILITY
+
+Do not autoplay disturbing or dramatic audio.
+
+If ambient audio is introduced, it must be optional, clearly controllable, and muted by default.
+
+Provide visible audio controls if audio exists.
+
+Respect browser autoplay restrictions.
+
+Accessibility requirements:
+
+- Keyboard navigation.
+- Visible focus indicators.
+- Semantic HTML.
+- Proper labels.
+- Alt text.
+- Accessible forms.
+- Accessible navigation.
+- Sufficient contrast.
+- Reduced-motion support.
+- Screen-reader-compatible memorial information.
+- A usable non-WebGL route through the content.
+
+The 3D scene must not be the only way to access a memorial's information.
+
+Provide an accessible equivalent, such as a memorial index or list.
+
+---
+
+18. RESPONSIVE DESIGN
+
+Do not treat mobile as a scaled-down desktop.
+
+On mobile:
+
+- Simplify the 3D scene where necessary.
+- Preserve the sense of monumental scale.
+- Keep the camera movement comfortable.
+- Make banners tappable.
+- Avoid tiny hit targets.
+- Keep memorial photographs readable.
+- Prevent accidental scroll/camera conflicts.
+- Keep the navigation accessible.
+- Ensure the close-up can be exited easily.
+- Avoid excessive GPU and memory consumption.
+
+On small screens, the close-up can adapt its composition to give the photograph and memorial information enough space.
+
+Test portrait and landscape orientations.
+
+---
+
+19. VISUAL QUALITY CONTROL
+
+Do not declare the work finished simply because it compiles.
+
+Inspect the actual rendered result.
+
+Evaluate:
+
+Architecture
+
+- Is the hall genuinely square?
+- Are there 100 columns in a 10 × 10 arrangement?
+- Does the building feel monumental?
+- Are the columns proportionate?
+- Are the capitals convincing?
+- Is the northern portico correct?
+- Does the roof feel structurally plausible?
+- Do the walls and entrances feel architectural?
+
+Materials
+
+- Does stone look like stone?
+- Does timber look like timber?
+- Are shadows grounded?
+- Are surfaces excessively glossy?
+- Are repeated textures obvious?
+- Does lighting reveal architectural detail?
+
+Banners
+
+- Do they hang naturally?
+- Are they attached correctly?
+- Does the cloth move convincingly?
+- Are photographs readable?
+- Do different banners move independently?
+- Does clicking a banner select the correct one?
+
+Camera
+
+- Does the journey feel smooth?
+- Does the visitor feel human-sized?
+- Is the camera collision-safe?
+- Does the banner close-up work?
+- Does the return transition restore the previous position?
+- Do scroll and wind behave correctly?
+
+Emotional purpose
+
+- Are the dates immediately visible?
+- Are the people the emotional centre?
+- Are visual effects restrained?
+- Does the experience acknowledge loss without becoming exploitative?
+- Does the ending communicate hope without false optimism?
+
+Practical website
+
+- Does navigation work?
+- Do all pages load?
+- Are forms usable?
+- Is privacy protected?
+- Are payment states accurate?
+- Do English, Persian, and German work?
+- Does RTL work properly?
+
+---
+
+20. IMPLEMENTATION ORDER
+
+Work in stages. Do not attempt to improve everything simultaneously without a stable foundation.
+
+Phase 1 — Repository audit
+
+Inspect the current code and assets.
+
+Identify the current architecture and implementation weaknesses.
+
+Create an implementation plan based on the actual repository.
+
+Phase 2 — Architectural reconstruction
+
+Correct the Hall's square footprint, column grid, dimensions, columns, capitals, roof, portico, walls, entrances, and materials.
+
+Make the environment monumental and coherent.
+
+Phase 3 — Cinematic camera system
+
+Implement the scroll-controlled camera journey.
+
+Ensure human-scale perspective, smooth transitions, collision avoidance, and a coherent ending.
+
+Phase 4 — Memorial banners
+
+Implement the physical fabric system, photographs, placement, and data-driven memorial records.
+
+Phase 5 — Interactive memorial close-ups
+
+Implement the full banner selection state machine, camera approach, close-up composition, information presentation, and return transition.
+
+Test multiple banners in different positions and orientations.
+
+Phase 6 — Environmental motion
+
+Implement shared wind, cloth response, flames, dust, atmospheric depth, and restrained lighting effects.
+
+Ensure scroll velocity controls wind independently of camera progress.
+
+Phase 7 — Visual identity and storytelling
+
+Refine typography, colours, navigation, dates, visual hierarchy, transitions, and emotional progression.
+
+Phase 8 — Practical pages
+
+Implement and refine Remembrance, Gallery, Assistance, Transparency, Contributors, Contribute, About, and footer pages.
+
+Phase 9 — Technical and accessibility work
+
+Complete responsive design, internationalization, performance, security, accessibility, and fallback behaviour.
+
+Phase 10 — Testing and final review
+
+Run the build, type checks, linting, and available tests.
+
+Inspect the actual browser rendering.
+
+Test interactions on desktop and mobile.
+
+Fix problems rather than documenting them as acceptable limitations.
+
+---
+
+21. REFERENCE MATERIAL — STUDY THESE BEFORE MODELLING
+
+These are research and visual references. They are not instructions to copy another website's design or reproduce another building.
+
+Use them to understand architecture, scale, materials, historical documentation, and immersive presentation.
+
+A. Getty — Persepolis Reimagined
+
+Primary interactive experience:
+
+https://persepolis.getty.edu/
+
+Study its immersive navigation, transitions, architectural presentation, object close-ups, and use of storytelling.
+
+Important: the Getty experience reconstructs the wider Persepolis complex. ADINEH should reconstruct only the Hall of the Hundred Columns as its homepage environment.
+
+Getty's description of the project:
+
+https://www.getty.edu/art/exhibitions/persia/
+
+Getty's explanation of the immersive project and its research process:
+
+https://www.getty.edu/about/whatwedo/getty_magazine/gettymag_spring2022.pdf
+
+Getty's video and visual material:
+
+https://www.getty.edu/news/persepolis-getty-youtube-video-ancient-persia-virtual-history/
+
+B. Encyclopaedia Iranica — Persepolis
+
+https://www.iranicaonline.org/articles/persepolis/
+
+Use this for the documented architectural characteristics of the Hall of the Hundred Columns, its dimensions, column arrangement, height, portico, and architectural context.
+
+Do not confuse the Hall with the Apadana or other Persepolis buildings.
+
+C. University of Chicago — Persepolis archival photographs
+
+https://artsandculture.google.com/story/persepolis-isac-museum/KwVRKSxv_NfpLQ?hl=en
+
+This collection is especially useful.
+
+Study:
+
+- The Persepolis plan.
+- Archival photographs.
+- Hall of 100 Columns doorway relief.
+- Double-bull column capital with worker.
+- Architectural details.
+- Historical excavation photographs.
+- The relationship between monumental structures and human scale.
+
+Pay particular attention to the photograph titled:
+
+DOUBLE-BULL COLUMN CAPITAL WITH WORKER
+
+The worker provides a valuable human-scale reference for the monumental sculptural elements.
+
+D. Smithsonian — Ernst Herzfeld photographic archive
+
+https://www.si.edu/object/archives/sova-fsa-a-06
+
+Search the collection for Persepolis and architectural photographs.
+
+Look for:
+
+- Columns.
+- Column bases.
+- Complex capitals.
+- Doorways.
+- Excavation photographs.
+- Hall of 100 Columns.
+- Structural remains.
+
+Use the images as archaeological references, not as direct textures without checking their rights and quality.
+
+E. The Metropolitan Museum of Art — Achaemenid bull capital
+
+https://www.metmuseum.org/art/collection/search/324025
+
+Study the form of the Achaemenid bull capital.
+
+The Met identifies this object as an Achaemenid limestone bull's head from a column capital, dated to approximately the fifth century BCE.
+
+Its page also provides access to a public-domain image.
+
+F. Architectural reconstruction and timber roof
+
+https://textbookofarchitecture.com/rule/persian-columned-hall
+
+Use this to understand the square column-grid principle, the timber-supported roof concept, and the relationship between columned halls and porticoes.
+
+G. Scholarly architectural reconstruction material
+
+https://webfiles.ucpress.edu/oa/9780520964952_WEB.pdf
+
+Consult the material concerning Persepolis and the Hall of 100 Columns, including its plan and architectural reconstruction.
+
+A useful search within the publication is:
+
+"Hall of 100 Columns"
+
+Another useful visual reference for the double-bull capital:
+
+https://static1.squarespace.com/static/665eb5267d514a33168dfeff/t/667bcc4c3f765a58a0922a06/1719389460642/COB-05-early-timber.pdf
+
+Use the relevant illustrations to understand the column and capital composition.
+
+Reference-use rules
+
+1. Do not use a photograph of the Apadana as if it were the Hall of the Hundred Columns.
+2. Do not substitute generic Greek or Roman architecture.
+3. Do not use an image as proof of a feature it does not actually show.
+4. Do not copy Getty's entire environment or its visual identity.
+5. Do not use copyrighted photographs as production assets without checking the licence.
+6. Use references to model the building accurately.
+7. When uncertain, document the uncertainty instead of inventing certainty.
+
+---
+
+22. FINAL NON-NEGOTIABLE RULES
+
+- ADINEH is a memorial and humanitarian platform.
+- The central dates are 18–19 Dey 2584 / 8–9 January 2026.
+- The Hall of the Hundred Columns is the only architectural environment for the cinematic homepage.
+- The building must be monumental, historically informed, and treated respectfully.
+- Do not depict Persepolis being destroyed.
+- Do not make the architecture look like a small house, corridor, or miniature model.
+- The homepage alone is cinematic 3D.
+- All other pages remain practical and polished.
+- The navigation must remain available.
+- Memorial banners must be interactive.
+- Clicking a banner must move the camera toward that exact banner.
+- The close-up must present the real photograph and verified memorial information.
+- The camera must return smoothly to the previous position.
+- Scroll position controls the camera journey.
+- Scroll velocity controls wind intensity and direction.
+- Wind must affect cloth, flames, and subtle environmental effects through a shared system.
+- Bloodshed must be acknowledged symbolically and with dignity, not erased and not turned into graphic decoration.
+- Never invent victims, identities, photographs, biographies, statistics, or financial information.
+- Protect assistance applicants' identities and private information.
+- Never make assistance conditional on public exposure.
+- Never introduce donor rankings.
+- Support English, Persian RTL, and German.
+- Preserve working functionality.
+- Optimize the 3D scene for real devices.
+- Respect reduced-motion settings.
+- Provide a usable fallback when WebGL is unavailable.
+- Test the actual implementation rather than assuming it works.
+
+What success looks like
+
+The result should be an exceptionally detailed, immersive, technically sound, and emotionally responsible digital memorial.
+
+A visitor should be able to enter the monumental Hall, understand why the dates matter, encounter the memorial banners, approach an individual photograph, spend a moment with that person's memory, and return to the wider architectural space.
+
+The experience must be beautiful, but beauty is not the final objective.
+
+The final objective is remembrance.
+
+They lived. They mattered. We remember. We will not forget. There is still hope.

@@ -1,0 +1,6 @@
+{
+  "name": "ADINEH",
+  "description": "Independent humanitarian and remembrance archive dedicated to the lives lost on 18 and 19 Dey 2584 (January 8 and 9, 2026) and to sustaining hope through aid.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

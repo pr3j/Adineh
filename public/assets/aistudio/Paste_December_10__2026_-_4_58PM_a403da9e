@@ -1,0 +1,1240 @@
+ADINEH — THE LIVING ARCHIVE
+
+Complete Creative Direction, Brand Identity, UX/UI Design & Next.js Development Brief
+
+You are responsible for designing and implementing ADINEH, an independent humanitarian and remembrance platform operating under:
+
+adineh.mh3n.com
+
+This is not an ordinary charity website, a commercial landing page, or a conventional memorial website.
+
+ADINEH is a permanent humanitarian initiative dedicated to remembering the people who lost their lives during January 8 and 9, 2026, and providing assistance to people who need it, regardless of age or background.
+
+The platform must preserve memories, document history responsibly, provide humanitarian assistance, recognize contributors equally, and maintain a permanent photographic archive of meaningful human experiences.
+
+Its purpose is both remembrance and continued humanitarian action.
+
+The website must communicate dignity, humanity, permanence, compassion, credibility, and extraordinary attention to detail.
+
+This project must receive a higher level of visual and design craftsmanship than a conventional portfolio website.
+
+Your objective is to create an exceptional digital institution, not simply a functional website.
+
+---
+
+PART I — CREATIVE DIRECTION
+
+1. The chosen visual direction: THE LIVING ARCHIVE
+
+The selected art direction is:
+
+THE LIVING ARCHIVE
+
+The design philosophy combines:
+
+- Contemporary cultural institution aesthetics.
+- High-end editorial and publication design.
+- Historical archival presentation.
+- Humanitarian warmth.
+- Minimalist visual identity.
+- Museum-quality photographic composition.
+- Contemporary digital craftsmanship.
+
+The website should feel like entering a carefully curated institution dedicated to preserving human memories.
+
+It should be visually sophisticated, emotionally meaningful, welcoming, and timeless.
+
+It must not look like a generic nonprofit template.
+
+Fundamental design philosophy
+
+Simplicity does not mean emptiness.
+
+Minimalism does not mean a lack of personality.
+
+Luxury does not mean excessive decoration.
+
+Beauty does not mean complicated animation.
+
+The quality of this website must come from composition, typography, visual hierarchy, spacing, photography, colour relationships, interaction design, and extraordinary consistency.
+
+Every element must have a reason to exist.
+
+Do not add components merely to fill space.
+
+Do not use decorative elements that weaken the visual composition.
+
+Do not make the website look like a generic AI-generated design.
+
+The final result should look individually art-directed by an exceptional design studio.
+
+2. Colour identity
+
+Establish the following initial palette as the foundation.
+
+Primary colours
+
+Obsidian:
+#171918
+
+Warm Ivory:
+#F3F0E8
+
+Muted Crimson:
+#762F32
+
+Stone:
+#AAA398
+
+Muted Botanical Green:
+#526B63
+
+Colour application
+
+Warm ivory should be the primary background environment.
+
+Obsidian should be used for typography, dark sections, navigation details, and important structural elements.
+
+Muted crimson should be used selectively for meaningful emphasis, important archival identifiers, and carefully chosen interaction states.
+
+Stone should support secondary typography, borders, captions, and subtle visual separation.
+
+Botanical green should be reserved for appropriate humanitarian contexts, positive states, and selected supporting details.
+
+Do not distribute all colours equally.
+
+The palette must remain disciplined.
+
+Do not introduce unnecessary gradients.
+
+Avoid saturated colours, excessive shadows, neon effects, and generic blue-and-green nonprofit aesthetics.
+
+Create a complete semantic colour system with light and dark variants.
+
+The dark theme must be a fully designed experience, not a simple inversion of the light theme.
+
+3. Typography
+
+Typography is one of the most important parts of this project.
+
+Build a carefully coordinated multilingual typographic system.
+
+English and German
+
+Use a sophisticated editorial serif for large headings, selected statements, and important numerical compositions.
+
+Pair it with a highly readable contemporary sans-serif for body text, navigation, interface controls, metadata, and descriptions.
+
+The combination must feel editorial, architectural, and timeless.
+
+Persian
+
+Persian must have its own carefully considered typographic treatment.
+
+Use a high-quality Persian typeface with excellent readability, correct shaping, and appropriate spacing.
+
+Do not simply mirror the English design.
+
+Persian must have its own carefully composed typographic hierarchy, RTL navigation, alignment, spacing, and reading rhythm.
+
+Do not use decorative calligraphy everywhere.
+
+Typography requirements
+
+Establish:
+
+- Display typography.
+- Main page headings.
+- Section headings.
+- Body typography.
+- Secondary text.
+- Captions.
+- Archival metadata.
+- Navigation.
+- Buttons.
+- Numbers and dates.
+
+Use fluid responsive typography where appropriate.
+
+Avoid unnecessarily small text.
+
+Typography must remain accessible and comfortable on mobile devices.
+
+Self-host fonts where practical, with appropriate font subsetting and loading strategies.
+
+---
+
+PART II — VISUAL DESIGN LANGUAGE
+
+4. Layout and composition
+
+The visual language must be editorial rather than card-based.
+
+Use:
+
+- Generous whitespace.
+- Sophisticated asymmetrical compositions.
+- Carefully controlled grid systems.
+- Large photographic compositions.
+- Strong typographic hierarchy.
+- Thin separators.
+- Restrained borders.
+- Precise alignment.
+- Intentional negative space.
+- Varied section proportions.
+
+Do not make every section look identical.
+
+Do not place everything inside rounded rectangles.
+
+Avoid excessive card grids.
+
+Use cards only where they genuinely improve information organization.
+
+The website should have visual rhythm.
+
+A visitor should encounter a sequence of different compositions, rather than scrolling through repetitive sections.
+
+Develop a responsive layout system with carefully defined spacing, widths, grids, and breakpoints.
+
+5. Photography and image art direction
+
+Photography is central to ADINEH.
+
+Create three distinct photographic treatments.
+
+A. Human moments
+
+This category contains photographs of:
+
+- Children playing.
+- Education.
+- Friendship.
+- Community.
+- Everyday happiness.
+- Human connections.
+- Positive experiences.
+- Memorable occasions.
+
+Visual treatment:
+
+- Natural colours.
+- Authentic moments.
+- Warm lighting.
+- Documentary photography.
+- Minimal post-processing.
+- Honest photographic presentation.
+
+B. Remembrance
+
+This category belongs to the historical and memorial archive.
+
+Visual treatment:
+
+- Restrained monochrome photography where appropriate.
+- Archival presentation.
+- Carefully structured captions.
+- Dates and verified information.
+- Respectful image treatment.
+- No sensationalism.
+
+C. Humanitarian work
+
+This category documents actual assistance and community activities.
+
+Visual treatment:
+
+- Natural colour.
+- Documentary photography.
+- Authentic interactions.
+- Focus on the work and human dignity.
+- Avoid portraying beneficiaries as objects of sympathy.
+
+Image requirements
+
+Never use fake documentary photography presented as genuine historical material.
+
+Never fabricate photographs, names, identities, or historical records.
+
+Use clearly identified placeholder assets during development.
+
+Never expose sensitive beneficiary information through image captions, filenames, EXIF metadata, or location metadata.
+
+Children's photographs must have appropriate guardian consent and safeguarding review.
+
+Participation in photography must never be a condition for receiving assistance.
+
+Build a reusable image presentation system with:
+
+- Multiple aspect ratios.
+- Responsive image sizing.
+- Proper loading strategies.
+- Accessible descriptions.
+- Optional captions.
+- Full-screen viewing.
+- Keyboard navigation.
+
+---
+
+PART III — WEBSITE ARCHITECTURE
+
+6. Required public pages
+
+Build the following nine principal pages.
+
+PAGE 01 — HOME
+
+Route: /
+
+The homepage is the most important composition in the entire experience.
+
+It must immediately establish ADINEH's identity and purpose.
+
+The opening should include:
+
+1. Distinctive ADINEH wordmark.
+2. Refined navigation.
+3. Strong editorial headline.
+4. Carefully selected photographic composition.
+5. Brief introduction.
+6. A meaningful introduction to remembrance.
+7. A preview of the photographic archive.
+8. An introduction to humanitarian activities.
+9. Financial transparency highlights.
+10. A contribution invitation.
+11. An elegant closing composition.
+
+Do not put every section on the homepage.
+
+The homepage should introduce the institution and guide visitors toward the appropriate pages.
+
+The opening must not resemble a commercial landing page.
+
+Avoid giant donation buttons, artificial urgency, stock charity imagery, and excessive promotional language.
+
+PAGE 02 — IN REMEMBRANCE
+
+Route: /remembrance
+
+This is the central memorial archive.
+
+Its purpose is to preserve the memory of the people who lost their lives during January 8 and 9, 2026.
+
+Include:
+
+- A dedicated introduction.
+- Historical context.
+- Verified names where publication is appropriate.
+- Photographs where available and authorized.
+- Individual remembrance entries.
+- Historical documentation.
+- Personal memories and tributes.
+- Chronological archival organization.
+
+Do not invent historical facts.
+
+Do not publish unverified identities.
+
+Do not expose sensitive information about surviving relatives.
+
+Provide a dignified visual experience.
+
+Individual entries should be carefully structured and easy to navigate.
+
+The archive must be expandable indefinitely.
+
+PAGE 03 — MOMENTS / GALLERY
+
+Route: /gallery
+
+This is the permanent photographic archive.
+
+It is one of the most important parts of ADINEH.
+
+Include:
+
+- Happy moments.
+- Childhood memories.
+- Educational activities.
+- Community activities.
+- Humanitarian events.
+- Friendship and family moments where authorized.
+- Memorable experiences.
+
+Create an exceptional editorial gallery.
+
+Requirements:
+
+- Masonry or carefully art-directed grid compositions.
+- Multiple image ratios.
+- Category filters.
+- Chronological browsing.
+- Search where useful.
+- Image captions.
+- Dates.
+- Optional descriptions.
+- Full-screen image viewer.
+- Accessible keyboard controls.
+- Lazy loading.
+- Responsive image optimization.
+
+Avoid making the gallery resemble Instagram or a generic photo-sharing platform.
+
+It should feel like a curated institutional archive.
+
+PAGE 04 — OUR WORK
+
+Route: /work
+
+Explain ADINEH's humanitarian activities.
+
+Potential categories:
+
+- Children's assistance.
+- Educational support.
+- Essential supplies.
+- Emergency assistance.
+- Financial assistance.
+- Community support.
+- Other verified humanitarian initiatives.
+
+Each project should have:
+
+- Title.
+- Description.
+- Category.
+- Status.
+- Publication date.
+- Relevant photographs where appropriate.
+- Optional progress information.
+- Documented outcomes.
+
+Never expose private beneficiary records.
+
+Distinguish between completed, ongoing, and planned initiatives.
+
+Never present planned work as completed work.
+
+PAGE 05 — TRANSPARENCY
+
+Route: /transparency
+
+Financial transparency is fundamental.
+
+Include:
+
+- Total contributions received.
+- Total assistance distributed.
+- Operational expenses.
+- Available balance.
+- Contribution categories.
+- Reporting periods.
+- Downloadable reports.
+- Transaction summaries where safe and appropriate.
+- Explanations of financial methodology.
+
+The financial data must come from verified records.
+
+Never fabricate totals or present demonstration numbers as real financial information.
+
+Clearly distinguish gross contributions, fees, expenses, and distributed assistance.
+
+Protect private financial information.
+
+Build a reporting architecture that can support future growth.
+
+PAGE 06 — CONTRIBUTORS
+
+Route: /contributors
+
+Create a beautifully designed searchable contributor directory.
+
+This is not a leaderboard.
+
+There must be:
+
+- No rankings.
+- No first-place positions.
+- No medals.
+- No contribution-based status hierarchy.
+- No visual distinction based on contribution size.
+
+Every contributor deserves equal respect.
+
+Required features:
+
+- Fast search.
+- Name search.
+- Display-name search.
+- Alphabetical sorting.
+- Contribution-period filtering.
+- Contribution-source filtering where appropriate.
+- Pagination or efficient incremental loading.
+- Anonymous contributor support.
+- Optional contributor messages.
+- Clear empty states.
+- Responsive layout.
+
+The interface should feel like a sophisticated archival index.
+
+The search experience should be exceptionally polished.
+
+Allow contributors to remain anonymous.
+
+Publicly display a contributor's identity only with appropriate permission.
+
+Never expose payment identifiers, private email addresses, wallet addresses, or sensitive transaction information.
+
+PAGE 07 — CONTRIBUTE
+
+Route: /contribute
+
+Create a simple, trustworthy contribution experience.
+
+Support both Iranian and international contribution pathways.
+
+Paymento is already configured and is the initial international payment integration.
+
+ZarinPal is pending gateway approval and should be implemented as a provider that can be enabled when credentials and approval become available.
+
+The payment architecture must support multiple providers without coupling the entire website to one gateway.
+
+Include:
+
+- Available payment methods.
+- Custom contribution amounts.
+- Suggested amounts without pressure.
+- Anonymous contributions.
+- Contribution purpose where applicable.
+- Clear payment instructions.
+- Payment status.
+- Receipt or contribution reference.
+- Appropriate failure and cancellation states.
+
+Do not expose secrets or payment credentials in client-side code.
+
+Do not claim that a contribution has succeeded until the provider confirms it server-side.
+
+Never trust client-submitted payment amounts or payment status.
+
+Verify provider callbacks and transaction references.
+
+Maintain proper reconciliation records.
+
+PAGE 08 — ABOUT ADINEH
+
+Route: /about
+
+Explain:
+
+- What ADINEH is.
+- Why it exists.
+- Its origin.
+- Its long-term purpose.
+- Its humanitarian principles.
+- Its commitment to remembrance.
+- Its commitment to transparency.
+- Its commitment to privacy and dignity.
+
+Keep the writing sincere, restrained, and human.
+
+Avoid corporate mission-statement clichés.
+
+PAGE 09 — REQUEST ASSISTANCE
+
+Route: /assistance
+
+Create a private and respectful assistance application experience.
+
+Anyone who needs help should be able to request assistance.
+
+Do not limit the application to children or a specific demographic.
+
+Include:
+
+- Type of assistance requested.
+- Description of circumstances.
+- Preferred contact method.
+- Contact information.
+- Optional supporting documents.
+- Privacy explanation.
+- Submission confirmation.
+- Application reference.
+- Private application-status mechanism.
+
+The application must be secure.
+
+Do not publish applicant identities or individual cases.
+
+Collect only the minimum information required.
+
+Do not promise that every application will be approved.
+
+---
+
+PART IV — SUPPORTING PAGES
+
+7. Additional routes
+
+Create:
+
+- /privacy
+- /terms
+- /safeguarding
+- /contact
+
+These pages must be professionally designed and fully localized.
+
+The safeguarding page must explain:
+
+- Child protection.
+- Guardian consent.
+- Photography permissions.
+- Media publication standards.
+- Removal requests.
+- Sensitive information handling.
+
+Do not write fictional legal guarantees.
+
+Legal and regulatory text must be reviewed before production.
+
+---
+
+PART V — MULTILINGUAL EXPERIENCE
+
+8. English, Persian and German
+
+The website must support three complete languages:
+
+- English: en
+- Persian: fa
+- German: de
+
+All public pages and important interface states must be localized.
+
+Persian must use native RTL layout.
+
+Do not translate only the visible headings.
+
+Translate:
+
+- Navigation.
+- Buttons.
+- Forms.
+- Validation.
+- Error states.
+- Search.
+- Empty states.
+- Accessibility labels.
+- Metadata.
+- Captions.
+- Payment instructions.
+- Privacy information.
+- Footer.
+- Confirmation messages.
+
+Use appropriate locale routing, such as:
+
+/en/
+/fa/
+/de/
+
+Use a consistent language-switching interface.
+
+Preserve the current page when switching languages whenever possible.
+
+Configure:
+
+- Correct document language.
+- Correct text direction.
+- Localized date formatting.
+- Localized numbers where appropriate.
+- Correct currency formatting.
+- Appropriate font loading.
+- Localized metadata.
+
+For Persian, ensure all mixed-direction content, such as Latin names, email addresses, payment references, and numerical identifiers, is rendered correctly.
+
+Use logical CSS properties rather than hardcoding left/right positioning.
+
+Do not create three disconnected versions of the website.
+
+They must share one coherent design system.
+
+---
+
+PART VI — NAVIGATION AND GLOBAL COMPONENTS
+
+9. Header
+
+Create a refined, distinctive header.
+
+Include:
+
+- ADINEH wordmark.
+- Main navigation.
+- Language selector.
+- Light/dark appearance control if enabled.
+- Contribution access.
+
+The header should be visually restrained.
+
+It may become more compact while scrolling, but avoid distracting movement.
+
+Mobile navigation must receive the same design attention as desktop navigation.
+
+10. Footer
+
+The footer should be a memorable closing composition.
+
+Include:
+
+- ADINEH identity.
+- Short institutional statement.
+- Navigation.
+- Remembrance link.
+- Gallery link.
+- Assistance link.
+- Contribution link.
+- Contact information.
+- Language selector.
+- Privacy and safeguarding links.
+- Copyright and appropriate publication details.
+
+Do not make the footer a generic collection of columns.
+
+11. Reusable components
+
+Build a coherent reusable component system.
+
+Potential components:
+
+- SiteHeader
+- MobileNavigation
+- SiteFooter
+- Wordmark
+- LanguageSwitcher
+- ThemeSwitcher
+- EditorialHero
+- SectionHeading
+- EditorialDivider
+- ArchiveEntry
+- MemorialEntry
+- PhotoGallery
+- PhotoViewer
+- GalleryFilters
+- ContributorDirectory
+- ContributorSearch
+- ContributorFilters
+- FinancialSummary
+- FinancialReport
+- ProjectEntry
+- AssistanceForm
+- ContributionForm
+- PaymentMethodSelector
+- Breadcrumbs
+- Pagination
+- EmptyState
+- ErrorState
+- LoadingState
+
+Components must be reusable without forcing every page into identical visual compositions.
+
+---
+
+PART VII — TECHNOLOGY AND ENGINEERING
+
+12. Technology stack
+
+Use:
+
+- Next.js with App Router.
+- React.
+- TypeScript.
+- Strict TypeScript configuration.
+- Modern CSS.
+- CSS Modules or a carefully structured global design system.
+- Server Components by default.
+- Client Components only where interactivity requires them.
+
+Use a currently supported stable Next.js release compatible with the project's environment.
+
+Do not use plain HTML as the primary implementation architecture.
+
+Do not replace Next.js with Vite.
+
+Do not use JavaScript instead of TypeScript.
+
+Recommended supporting technologies
+
+Evaluate the need for:
+
+- next-intl for localization.
+- Motion for selective animation.
+- Zod for schema validation.
+- React Hook Form for complex forms.
+- A suitable database for archival, contributor, and financial records.
+- A secure server-side authentication solution for administration.
+- A suitable image-storage provider.
+- A payment abstraction layer.
+
+Do not install unnecessary packages.
+
+Keep dependencies limited and justified.
+
+13. Application architecture
+
+Use a clean modular architecture.
+
+Separate:
+
+- Presentation.
+- Design tokens.
+- Localization.
+- Business logic.
+- Database access.
+- Payment integrations.
+- Authentication.
+- Administrative functionality.
+- Media handling.
+- Financial reporting.
+
+Keep sensitive operations on the server.
+
+Never place private API keys, payment secrets, database credentials, or authentication secrets in browser bundles.
+
+Use environment variables and provide an example environment file without real credentials.
+
+Use typed data models and validation.
+
+Build the application to remain maintainable for many years.
+
+14. Performance
+
+Performance is a design requirement.
+
+The website must not become slow because of visual ambition.
+
+Prioritize:
+
+- Server rendering.
+- Static generation where appropriate.
+- Efficient data fetching.
+- Optimized images.
+- Responsive image sizes.
+- Lazy loading.
+- Font subsetting.
+- Minimal JavaScript.
+- Code splitting.
+- Proper caching.
+- Efficient search.
+- Lightweight animation.
+- Avoiding unnecessary client-side state.
+
+Do not load the entire gallery on the homepage.
+
+Do not load every contributor record into the browser.
+
+Do not create massive client-side bundles.
+
+Avoid unnecessary animation libraries.
+
+Use CSS for simple transitions.
+
+Use Motion selectively when it genuinely improves the experience.
+
+Aim for excellent Core Web Vitals.
+
+Target excellent Lighthouse performance, accessibility, best practices, and SEO scores, without compromising real-world usability.
+
+15. Accessibility
+
+Implement:
+
+- Semantic HTML.
+- Keyboard navigation.
+- Visible focus states.
+- Screen-reader labels.
+- Accessible dialogs.
+- Accessible image descriptions.
+- Correct heading hierarchy.
+- Appropriate colour contrast.
+- Reduced-motion support.
+- Proper form error announcements.
+- Accessible search and filtering.
+
+Do not rely exclusively on colour to communicate meaning.
+
+The site must be usable by people with different accessibility needs.
+
+16. Security and privacy
+
+This project handles sensitive humanitarian information.
+
+Security must be treated seriously.
+
+Implement appropriate protections for:
+
+- Assistance applications.
+- Uploaded documents.
+- Administrative accounts.
+- Contributor records.
+- Payment records.
+- Financial reporting.
+- Media publication.
+- Authentication.
+- Server endpoints.
+
+Use upload validation, file-size limits, appropriate file types, access controls, and safe storage.
+
+Implement rate limiting and abuse prevention for public forms.
+
+Do not expose internal administrative routes.
+
+Do not publish sensitive personal information.
+
+Establish data-retention and deletion procedures.
+
+---
+
+PART VIII — ADMINISTRATION
+
+17. Private administrative interface
+
+The public website must have a secure administrative environment.
+
+This does not need to be linked in the public navigation.
+
+Administrators should be able to manage:
+
+Remembrance archive
+
+- Add entries.
+- Edit entries.
+- Upload approved photographs.
+- Manage captions.
+- Maintain publication status.
+- Record verification information.
+
+Gallery
+
+- Upload images.
+- Edit captions.
+- Assign categories.
+- Manage publication dates.
+- Approve or remove photographs.
+- Record consent status.
+
+Humanitarian projects
+
+- Create projects.
+- Edit descriptions.
+- Update statuses.
+- Add verified progress information.
+- Publish completed work.
+
+Contributors
+
+- Import or reconcile records.
+- Manage display names.
+- Manage anonymity.
+- Search and correct records.
+- Remove public display permissions.
+
+Financial records
+
+- Record contributions.
+- Reconcile provider payments.
+- Record assistance distributions.
+- Record operational expenses.
+- Generate financial reports.
+- Export accounting data.
+
+Assistance applications
+
+- Review private applications.
+- Change internal statuses.
+- Record decisions.
+- Communicate through secure channels.
+- Maintain access restrictions.
+
+Every sensitive administrative action should be appropriately permission-controlled and logged.
+
+Do not expose administrative data to public endpoints.
+
+---
+
+PART IX — MOTION AND INTERACTION
+
+18. Animation philosophy
+
+The motion language should be refined and noticeable, but restrained.
+
+Use animation to improve spatial continuity, hierarchy, and interaction feedback.
+
+Possible effects:
+
+- Gentle image reveals.
+- Carefully timed text entrances.
+- Subtle navigation transitions.
+- Refined hover states.
+- Elegant gallery transitions.
+- Smooth but restrained section reveals.
+- Subtle changes in header composition.
+
+Avoid:
+
+- Constant floating objects.
+- Animated particles.
+- Excessive parallax.
+- Long intro sequences.
+- Unnecessary loading animations.
+- Excessive scroll-triggered effects.
+- Motion that delays access to content.
+
+Respect reduced-motion preferences.
+
+The website must remain fully functional without animation.
+
+---
+
+PART X — SEO AND LONG-TERM PRESERVATION
+
+19. SEO
+
+Implement:
+
+- Unique metadata for every page.
+- Correct localized metadata.
+- Canonical URLs.
+- Language alternates.
+- Sitemap.
+- Robots configuration.
+- Open Graph metadata.
+- Appropriate structured data.
+- Descriptive image metadata.
+- Meaningful page titles.
+- Semantic content.
+
+Avoid keyword stuffing.
+
+20. Archival permanence
+
+ADINEH must be designed for long-term continuity.
+
+Avoid architectures that make it difficult to export data or migrate providers.
+
+Maintain:
+
+- Structured records.
+- Reliable backups.
+- Exportable contributor data.
+- Exportable financial reports.
+- Preserved original image files.
+- Clear content metadata.
+- Documented database schemas.
+- Reproducible deployment configuration.
+
+The archive should not depend on a single external service remaining available forever.
+
+---
+
+PART XI — DESIGN QUALITY REQUIREMENTS
+
+21. What must NOT happen
+
+Do not produce:
+
+- A generic charity template.
+- A generic SaaS dashboard aesthetic.
+- Excessive rounded cards.
+- Unnecessary gradients.
+- Bright nonprofit colour schemes.
+- Excessive drop shadows.
+- Decorative icons everywhere.
+- Fake testimonials.
+- Fake financial statistics.
+- Fake contributors.
+- Fabricated historical records.
+- Fake documentary photographs.
+- Placeholder Latin text in the final interface.
+- Inconsistent typography.
+- Inconsistent spacing.
+- Three separate designs for three languages.
+- An overcomplicated homepage.
+- Unnecessary animation.
+- A design that sacrifices mobile usability.
+
+Do not confuse the quantity of sections with quality.
+
+Do not make the website look like a portfolio project advertising its own design.
+
+It must feel like a real institution with a meaningful purpose.
+
+22. Quality benchmarks
+
+Evaluate the work against the following standards:
+
+1. Exceptional visual hierarchy.
+2. Distinctive and coherent identity.
+3. Excellent typography.
+4. Extraordinary photographic presentation.
+5. Sophisticated responsive layouts.
+6. Native-quality Persian RTL.
+7. Consistent English and German typography.
+8. Excellent mobile experience.
+9. Fast rendering.
+10. Accessible interaction.
+11. Trustworthy financial presentation.
+12. Respectful humanitarian communication.
+13. Secure handling of personal information.
+14. Maintainable architecture.
+15. Timeless visual identity.
+
+The result must be polished at every viewport.
+
+Desktop must not receive all the design attention while mobile becomes an afterthought.
+
+---
+
+PART XII — EXECUTION INSTRUCTIONS
+
+23. Work in a deliberate sequence
+
+Do not attempt to implement the entire website as one enormous unstructured component.
+
+Work in the following order:
+
+Phase 1 — Discovery
+
+Inspect the existing MH3N project.
+
+Study its:
+
+- Next.js configuration.
+- TypeScript setup.
+- Typography.
+- Spacing.
+- Existing design tokens.
+- Responsive principles.
+- Component architecture.
+- Animation conventions.
+
+Reuse the underlying engineering discipline where appropriate.
+
+However, ADINEH must have an independent visual identity.
+
+Do not copy the MH3N homepage.
+
+Phase 2 — Design foundation
+
+Establish:
+
+- Colour tokens.
+- Typography system.
+- Spacing scale.
+- Grid.
+- Breakpoints.
+- Buttons.
+- Links.
+- Form controls.
+- Image treatments.
+- Borders.
+- Navigation.
+- Animation conventions.
+- Light and dark themes.
+
+Phase 3 — Homepage
+
+Design and implement the homepage to an exceptionally high standard.
+
+Do not proceed with repetitive generic sections.
+
+Refine the opening composition, transitions, typography, image selection, and responsive behaviour.
+
+Phase 4 — Core pages
+
+Implement the remembrance archive, gallery, humanitarian work, transparency, contributors, and contribution pages.
+
+Maintain the visual identity while giving each page its own composition.
+
+Phase 5 — Supporting pages
+
+Implement About, Assistance, Privacy, Terms, Safeguarding, and Contact.
+
+Phase 6 — Localization
+
+Complete English, Persian, and German.
+
+Test actual RTL rendering, not merely translated text.
+
+Phase 7 — Engineering
+
+Implement the data layer, administrative interface, payment abstraction, security, and media-management functionality.
+
+Keep payment credentials and sensitive data server-side.
+
+Phase 8 — Refinement
+
+Test:
+
+- Desktop.
+- Tablet.
+- Mobile.
+- Persian RTL.
+- German text expansion.
+- Light theme.
+- Dark theme.
+- Keyboard navigation.
+- Reduced motion.
+- Loading states.
+- Empty states.
+- Error states.
+- Image loading.
+- Performance.
+
+Correct visual inconsistencies.
+
+Review every page individually.
+
+---
+
+FINAL CREATIVE DIRECTIVE
+
+ADINEH should become a permanent digital place for remembrance and humanitarian action.
+
+Its beauty should not come from extravagance.
+
+It should come from care.
+
+Every photograph should be treated with respect.
+
+Every name should be treated with dignity.
+
+Every contribution should be treated equally.
+
+Every person asking for help should be treated with humanity.
+
+Every visual decision should serve the institution's purpose.
+
+The design must feel contemporary today and remain meaningful many years from now.
+
+Build something that could stand alongside the world's most carefully designed cultural institutions and independent editorial publications.
+
+Do not settle for the first attractive result.
+
+Refine the work.
+
+Question the composition.
+
+Improve the typography.
+
+Remove unnecessary elements.
+
+Test every language.
+
+Pay attention to the smallest details.
+
+ADINEH — The Living Archive.
+
+A permanent commitment to remembrance, dignity, and humanity.

@@ -1,0 +1,98 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg-canvas: #f3f0e8;
+  --bg-surface: #eae5da;
+  --bg-elevated: #faf8f3;
+  --ink-primary: #171918;
+  --ink-secondary: #5a554e;
+  --ink-muted: #7c756b;
+  --accent-crimson: #762f32;
+  --accent-crimson-hover: #5e2426;
+  --accent-botanical: #526b63;
+  --border-hairline: rgba(23, 25, 24, 0.11);
+  --border-strong: rgba(23, 25, 24, 0.22);
+}
+
+.dark {
+  --bg-canvas: #121413;
+  --bg-surface: #1b1e1c;
+  --bg-elevated: #212523;
+  --ink-primary: #f3f0e8;
+  --ink-secondary: #c4bdb2;
+  --ink-muted: #938c81;
+  --accent-crimson: #b54a4f;
+  --accent-crimson-hover: #c95d62;
+  --accent-botanical: #6d8e83;
+  --border-hairline: rgba(243, 240, 232, 0.11);
+  --border-strong: rgba(243, 240, 232, 0.22);
+}
+
+html {
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  scroll-behavior: smooth;
+  font-feature-settings: "kern" 1, "liga" 1;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  font-family: "Plus Jakarta Sans", "Noto Sans JP", "Noto Sans SC", system-ui, sans-serif;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html[lang="fa"] body,
+html[lang="ar"] body {
+  font-family: "Vazirmatn", "Noto Sans Arabic", system-ui, sans-serif;
+  line-height: 1.85;
+}
+
+html[lang="ja"] body {
+  font-family: "Noto Sans JP", "Plus Jakarta Sans", sans-serif;
+}
+
+html[lang="zh"] body {
+  font-family: "Noto Sans SC", "Plus Jakarta Sans", sans-serif;
+}
+
+.font-editorial {
+  font-family: "Cormorant Garamond", "Vazirmatn", Georgia, serif;
+}
+
+html[lang="fa"] .font-editorial,
+html[lang="ar"] .font-editorial {
+  font-family: "Vazirmatn", "Noto Sans Arabic", "Cormorant Garamond", serif;
+}
+
+.font-mono-archival {
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.dark .optical-dark-copy {
+  letter-spacing: 0.01em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
